@@ -1,0 +1,33 @@
+[
+    {
+        "name": "Biriyani",
+        "Flavour":"spicy",
+        "price": 200,
+        "rating": 4.5
+    },
+    {
+        "name": "Cake",
+        "Flavour": "sweet",
+        "price": 350,
+        "rating": 4.0
+    },
+    {
+        "name": "Pasta",
+        "Flavour": "spicy",
+        "price": 100,
+        "rating": 2.5
+    },
+    {
+        "name": "Meals",
+        "Taste": "Regular",
+        "price": 150,
+        "rating": 4.3
+    },
+    {
+        "name": "Gulab Jamun",
+        "Taste": "Sweet",
+        "price": 200,
+        "rating": 3.9
+    }
+
+]
